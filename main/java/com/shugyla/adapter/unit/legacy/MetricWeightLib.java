@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.legacy; public class MetricWeightLib { public double gramsToKilograms(double g){return g/1000.0;} public double kilogramsToGrams(double kg){return kg*1000.0;} }

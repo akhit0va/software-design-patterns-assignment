@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.api; public enum TemperatureUnit { CELSIUS, KELVIN, FAHRENHEIT }

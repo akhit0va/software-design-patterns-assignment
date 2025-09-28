@@ -1,0 +1,7 @@
+package com.shugyla.adapter.data.legacy;
+import java.util.LinkedHashMap; import java.util.Map;
+public class FlatJsonLib {
+  public Map<String,String> parseFlatJson(String json){ Map<String,String> map=new LinkedHashMap<>(); String s=json.trim(); if(!s.startsWith("{")||!s.endsWith("}")) throw new IllegalArgumentException("Invalid JSON"); s=s.substring(1,s.length()-1).trim(); if(s.isEmpty()) return map; int i=0; while(i<s.length()){ int k1=s.indexOf('"',i); int k2=s.indexOf('"',k1+1); String key=s.substring(k1+1,k2); int colon=s.indexOf(':',k2+1); int v1=s.indexOf('"',colon+1); int v2=s.indexOf('"',v1+1); String val=s.substring(v1+1,v2); map.put(key,val); i=v2+1; int comma=s.indexOf(',',i); if(comma==-1) break; i=comma+1; } return map; }
+  public String buildFlatJson(Map<String,String> map){ StringBuilder sb=new StringBuilder(); sb.append('{'); boolean first=true; for(Map.Entry<String,String> e: map.entrySet()){ if(!first) sb.append(','); first=false; sb.append('"').append(escape(e.getKey())).append('"').append(':').append('"').append(escape(e.getValue())).append('"'); } sb.append('}'); return sb.toString(); }
+  private String escape(String s){ return s.replace("\\","\\\\").replace("\"","\\\"").replace("\n","\\n"); }
+}

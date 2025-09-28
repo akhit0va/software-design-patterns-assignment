@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.api; public enum WeightUnit { GRAM, KILOGRAM, OUNCE, POUND }

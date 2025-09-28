@@ -1,0 +1,1 @@
+package com.shugyla.adapter.data.api; public interface DataParser { String toJson(String xml); String toXml(String json, String rootName); }

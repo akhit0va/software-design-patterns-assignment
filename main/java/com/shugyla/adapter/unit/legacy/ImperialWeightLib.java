@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.legacy; public class ImperialWeightLib { public double ouncesToPounds(double oz){return oz/16.0;} public double poundsToOunces(double lb){return lb*16.0;} }

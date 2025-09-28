@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.api; public enum LengthUnit { METER, KILOMETER, INCH, FOOT, YARD, MILE }

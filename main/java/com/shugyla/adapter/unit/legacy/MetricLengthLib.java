@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.legacy; public class MetricLengthLib { public double metersToKilometers(double m){return m/1000.0;} public double kilometersToMeters(double km){return km*1000.0;} }

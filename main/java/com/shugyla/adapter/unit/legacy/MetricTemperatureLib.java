@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.legacy; public class MetricTemperatureLib { public double celsiusToKelvin(double c){return c+273.15;} public double kelvinToCelsius(double k){return k-273.15;} }

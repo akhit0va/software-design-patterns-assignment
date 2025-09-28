@@ -1,0 +1,1 @@
+package com.shugyla.adapter.unit.legacy; public class ImperialTemperatureLib { public double fahrenheitToRankine(double f){return f+459.67;} public double rankineToFahrenheit(double r){return r-459.67;} }
